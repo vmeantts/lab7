@@ -1,0 +1,75 @@
+[
+  {
+    "name": "Иван",
+    "surname": "Петров",
+    "phone": "+79001112233",
+    "subscribed": true,
+    "favoriteBooks": [
+      {
+        "name": "Мастер и Маргарита",
+        "author": "Михаил Булгаков",
+        "publishingYear": 1967,
+        "isbn": "978-5-17-090830-1",
+        "publisher": "АСТ"
+      },
+      {
+        "name": "Преступление и наказание",
+        "author": "Фёдор Достоевский",
+        "publishingYear": 1866,
+        "isbn": "978-5-04-116676-2",
+        "publisher": "Эксмо"
+      }
+    ]
+  },
+  {
+    "name": "Анна",
+    "surname": "Смирнова",
+    "phone": "+79004445566",
+    "subscribed": false,
+    "favoriteBooks": [
+      {
+        "name": "Мастер и Маргарита",
+        "author": "Михаил Булгаков",
+        "publishingYear": 1967,
+        "isbn": "978-5-17-090830-1",
+        "publisher": "АСТ"
+      },
+      {
+        "name": "1984",
+        "author": "Джордж Оруэлл",
+        "publishingYear": 1949,
+        "isbn": "978-5-17-080115-2",
+        "publisher": "АСТ"
+      },
+      {
+        "name": "Маленький принц",
+        "author": "Антуан де Сент-Экзюпери",
+        "publishingYear": 1943,
+        "isbn": "978-5-699-75567-7",
+        "publisher": "Эксмо"
+      }
+    ]
+  },
+  {
+    "name": "Иван",
+    "surname": "Петров",
+    "phone": "+79001112233",
+    "subscribed": true,
+    "favoriteBooks": [
+      {
+        "name": "Задача трёх тел",
+        "author": "Лю Цысинь",
+        "publishingYear": 2008,
+        "isbn": "978-5-04-089515-1",
+        "publisher": "Эксмо"
+      },
+      {
+        "name": "Метро 2033",
+        "author": "Дмитрий Глуховский",
+        "publishingYear": 2005,
+        "isbn": "978-5-17-089143-6",
+        "publisher": "АСТ"
+      }
+    ]
+  }
+]
